@@ -49,4 +49,4 @@
 **TODBCEnvironment** - encapsulates an ODBC environment. Provides global management of a group of database connections within an application.
 
    ****
-Full **ODBC API** in **Object Pascal** (in version with sources only)
+Full **ODBC API** in **Object Pascal**
